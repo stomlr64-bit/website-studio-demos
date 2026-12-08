@@ -1,0 +1,67 @@
+[
+  {
+    "file": "sky.jpg",
+    "author": "Ad pictures",
+    "source_page": "https://unsplash.com/photos/black-helicopter-flying-over-snow-covered-mountains-during-daytime-55cICSnnO3E",
+    "download_url": "https://images.unsplash.com/photo-1589907915524-b7375479c569?auto=format&fit=crop&fm=jpg&q=80&w=1800",
+    "license": "Unsplash License",
+    "bytes": 219318,
+    "dimensions": [
+      1800,
+      1200
+    ],
+    "use": "Стоковая иллюстрация демонстрационного бренда, не реальный маршрут/объект/работа"
+  },
+  {
+    "file": "modul.jpg",
+    "author": "Jeroen Overschie",
+    "source_page": "https://unsplash.com/photos/modern-cabin-with-large-windows-in-a-forest-setting-jeRoje2scas",
+    "download_url": "https://images.unsplash.com/photo-1771065999704-e133689927d0?auto=format&fit=crop&fm=jpg&q=80&w=1800",
+    "license": "Unsplash License",
+    "bytes": 641216,
+    "dimensions": [
+      1800,
+      1200
+    ],
+    "use": "Стоковая иллюстрация демонстрационного бренда, не реальный маршрут/объект/работа"
+  },
+  {
+    "file": "core.jpg",
+    "author": "sdl sanjaya",
+    "source_page": "https://unsplash.com/photos/a-computer-case-sitting-on-top-of-a-desk-VBVtNgkA3ak",
+    "download_url": "https://images.unsplash.com/photo-1738245494097-9b1e3971c3eb?auto=format&fit=crop&fm=jpg&q=80&w=1800",
+    "license": "Unsplash License",
+    "bytes": 451435,
+    "dimensions": [
+      1800,
+      2391
+    ],
+    "use": "Стоковая иллюстрация демонстрационного бренда, не реальный маршрут/объект/работа"
+  },
+  {
+    "file": "modul-detail.jpg",
+    "author": "Thierry Lemaitre",
+    "source_page": "https://unsplash.com/photos/modern-wooden-cabin-in-autumn-forest-vQjrfnJUVys",
+    "download_url": "https://images.unsplash.com/photo-1795204788955-171326bb0f60?auto=format&fit=crop&fm=jpg&q=80&w=1800",
+    "license": "Unsplash License",
+    "bytes": 1439407,
+    "dimensions": [
+      1800,
+      2700
+    ],
+    "use": "Стоковая иллюстрация демонстрационного бренда, не реальный маршрут/объект/работа"
+  },
+  {
+    "file": "core-detail.jpg",
+    "author": "Timur Kozmenko",
+    "source_page": "https://unsplash.com/photos/a-close-up-of-a-computer-case-with-neon-lights-9AuCpY9BKM4",
+    "download_url": "https://images.unsplash.com/photo-1640865993619-cb8f720bf908?auto=format&fit=crop&fm=jpg&q=80&w=1800",
+    "license": "Unsplash License",
+    "bytes": 256109,
+    "dimensions": [
+      1800,
+      1200
+    ],
+    "use": "Стоковая иллюстрация демонстрационного бренда, не реальный маршрут/объект/работа"
+  }
+]
